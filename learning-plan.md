@@ -6,4 +6,4 @@
 - [x] 建自己的仓库 my-notes
 - [x] 学会本地 Git：clone、add、commit、push
 - [x] 给第二个开源项目提贡献
-- [ ] 学一门编程语言入门
+- [x] 学一门编程语言入门
